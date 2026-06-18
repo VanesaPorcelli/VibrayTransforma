@@ -113,10 +113,24 @@ function App() {
                     </p>
 
                     <div className="hero-buttons">
-                      <button className="btn-primary">Descubre más 🪷</button>
-                      <button className="btn-secondary">
-                        Quiero agendar 🗓
+                      <button
+                        className="btn-primary"
+                        onClick={() =>
+                          document
+                            .getElementById("servicios")
+                            ?.scrollIntoView({ behavior: "smooth" })
+                        }
+                      >
+                        Descubre más 🪷
                       </button>
+                      <a
+                        href="https://wa.me/5491131807064"
+                        target="_blank"
+                        rel="noreferrer"
+                        className="btn-primary"
+                      >
+                        Quiero agendar 🗓
+                      </a>
                     </div>
                   </div>
 

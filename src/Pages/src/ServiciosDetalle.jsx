@@ -1,5 +1,5 @@
 import "./ServiciosDetalle.css";
-import logo from "../images/logo.png";
+import logo from "./images/logo.png";
 
 const WHATSAPP_URL = "https://wa.me/5491131807064";
 
