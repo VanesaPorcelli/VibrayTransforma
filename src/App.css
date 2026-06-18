@@ -187,6 +187,7 @@ body {
   font-size: 17px;
   font-weight: 600;
   cursor: pointer;
+  text-align: center;
 }
 
 .btn-primary {
