@@ -1,6 +1,4 @@
 import "./ServiciosDetalle.css";
-import logo from "./images/logo.png";
-
 const WHATSAPP_URL = "https://wa.me/5491131807064";
 
 function ServiciosDetalle() {
@@ -8,10 +6,6 @@ function ServiciosDetalle() {
     <main className="detalle-page">
       <header className="detalle-header">
         <a href="/" className="detalle-brand">
-          <div className="detalle-logo">
-            <img src={logo} alt="Vibra y Transforma" />
-          </div>
-
           <div className="detalle-brand-text">
             Vibra y<br />
             Transforma
