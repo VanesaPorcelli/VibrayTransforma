@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 import logo from "./images/logo.png";
-import sobreMi from "./images/sobre-mi.jpg";
+import sobreMi from "./images/logo.png";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ServiciosDetalle from "./Pages/src/ServiciosDetalle";
 
@@ -172,8 +172,7 @@ function App() {
                     <h2>Hola, soy Vanesa</h2>
                     <p>
                       Acompaño a personas a liberar bloqueos, elevar su energía
-                      y reconectar con su esencia a través de herramientas
-                      espirituales y terapéuticas.
+                      y reconectar con su esencia.
                     </p>
                     <p>
                       Durante años busqué respuestas afuera hasta comprender que
