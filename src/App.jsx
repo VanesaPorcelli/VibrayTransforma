@@ -1,13 +1,13 @@
 import { useState } from "react";
 import "./App.css";
 import logo from "./images/logo.png";
-import sobreMi from "./images/logo.png";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import ServiciosDetalle from "./Pages/src/ServiciosDetalle";
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const WHATSAPP_URL = "https://wa.me/5491131807064";
+
   const goTop = () => {
     document.getElementById("top")?.scrollIntoView({
       behavior: "smooth",
@@ -124,7 +124,7 @@ function App() {
                         Descubre más 🪷
                       </button>
                       <a
-                        href="https://wa.me/5491131807064"
+                        href={WHATSAPP_URL}
                         target="_blank"
                         rel="noreferrer"
                         className="btn-primary"
@@ -164,30 +164,33 @@ function App() {
                 </section>
 
                 <section id="sobre-mi" className="about">
-                  <div className="about-image">
-                    <img src={sobreMi} alt="Vanesa" />
-                  </div>
+                  <div className="about-content">
+                    <div className="about-logo-box">
+                      <img src={logo} alt="Vibra y Transforma" />
+                    </div>
 
-                  <div className="about-text">
-                    <h2>Hola, soy Vanesa</h2>
-                    <p>
-                      Acompaño a personas a liberar bloqueos, elevar su energía
-                      y reconectar con su esencia.
-                    </p>
-                    <p>
-                      Durante años busqué respuestas afuera hasta comprender que
-                      la verdadera transformación comienza dentro de uno mismo.
-                    </p>
-                    <p>
-                      Hoy acompaño procesos de cambio mediante limpiezas
-                      energéticas, tarot evolutivo, mesa cuántica y otras
-                      herramientas de conexión espiritual.
-                    </p>
-                    <p>
-                      Mi misión es ayudarte a recuperar tu poder personal, sanar
-                      aquello que ya no te permite avanzar y recordar quién sos
-                      realmente.
-                    </p>
+                    <div className="about-text">
+                      <h2>Hola, soy Vanesa</h2>
+                      <p>
+                        Acompaño a personas a liberar bloqueos, elevar su
+                        energía y reconectar con su esencia.
+                      </p>
+                      <p>
+                        Durante años busqué respuestas afuera hasta comprender
+                        que la verdadera transformación comienza dentro de uno
+                        mismo.
+                      </p>
+                      <p>
+                        Hoy acompaño procesos de cambio mediante limpiezas
+                        energéticas, tarot evolutivo, mesa cuántica y otras
+                        herramientas de conexión espiritual.
+                      </p>
+                      <p>
+                        Mi misión es ayudarte a recuperar tu poder personal,
+                        sanar aquello que ya no te permite avanzar y recordar
+                        quién sos realmente.
+                      </p>
+                    </div>
                   </div>
 
                   <div className="about-cta">
@@ -229,9 +232,13 @@ function App() {
                         <li>Mascotas: equilibrio energético y bienestar.</li>
                       </ul>
 
-                      <a className="service-button" href="/servicios#limpiezas">
+                      {/* Corregido: Se cambió <a> por <Link> */}
+                      <Link
+                        className="service-button"
+                        to="/servicios#limpiezas"
+                      >
                         Ver más información
-                      </a>
+                      </Link>
                     </div>
 
                     <div className="service-card">
@@ -256,9 +263,10 @@ function App() {
                         <span>y más...</span>
                       </div>
 
-                      <a className="service-button" href="/servicios#mesa">
+                      {/* Corregido: Se cambió <a> por <Link> */}
+                      <Link className="service-button" to="/servicios#mesa">
                         Ver más información
-                      </a>
+                      </Link>
                     </div>
 
                     <div className="service-card">
@@ -281,9 +289,10 @@ function App() {
                         <li>Procesos personales.</li>
                       </ul>
 
-                      <a className="service-button" href="/servicios#tarot">
+                      {/* Corregido: Se cambió <a> por <Link> */}
+                      <Link className="service-button" to="/servicios#tarot">
                         Ver más información
-                      </a>
+                      </Link>
                     </div>
                   </div>
                 </section>
@@ -366,6 +375,7 @@ function App() {
                     </div>
                   </div>
                 </section>
+
                 <section id="contacto" className="contact">
                   <h2>¿Lista para comenzar tu transformación?</h2>
 
@@ -382,6 +392,7 @@ function App() {
                     Agendar por WhatsApp
                   </a>
                 </section>
+
                 <a
                   className="whatsapp"
                   href={WHATSAPP_URL}
