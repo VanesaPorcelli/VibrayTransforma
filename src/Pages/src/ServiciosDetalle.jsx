@@ -305,9 +305,7 @@ function ServiciosDetalle() {
             </div>
 
             <div className="info-box valor-box">
-              <h4>Valor</h4>
-              <div className="valor-grande">$20.000</div>
-              <span className="modalidad-box">100% a distancia</span>
+
 
               <a
                 href={WHATSAPP_URL}
